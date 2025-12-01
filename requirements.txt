@@ -1,0 +1,8 @@
+streamlit
+pandas
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+faiss-cpu
+python-dotenv
